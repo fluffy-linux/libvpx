@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 ##
 ##  Copyright (c) 2013 The WebM project authors. All Rights Reserved.
 ##

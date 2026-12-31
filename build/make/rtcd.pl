@@ -1,4 +1,4 @@
-#!/usr/bin/env perl
+#!/sw/perl/bin/perl
 ##
 ##  Copyright (c) 2017 The WebM project authors. All Rights Reserved.
 ##
